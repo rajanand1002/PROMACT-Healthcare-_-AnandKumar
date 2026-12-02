@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+peft
+bitsandbytes
+accelerate
+trl
+rapidfuzz
+pandas
+textstat

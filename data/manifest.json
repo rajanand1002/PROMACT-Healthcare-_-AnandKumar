@@ -1,0 +1,16 @@
+[
+  {
+    "dataset": "openlifescienceai/medmcqa (Hugging Face Fallback)",
+    "download_date": "2026-12-01",
+    "license": "CC BY-SA 4.0 / MIT",
+    "clean_train_rows": 3136,
+    "clean_test_rows": 242
+  },
+  {
+    "dataset": "harishnair04/mtsamples (De-identified Transcriptions)",
+    "download_date": "2026-12-01",
+    "license": "Open / De-identified Public Corpus",
+    "clean_train_rows": 330,
+    "clean_test_rows": 0
+  }
+]
