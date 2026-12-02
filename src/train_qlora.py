@@ -82,7 +82,7 @@ def main():
     bnb_config = BitsAndBytesConfig(
         load_in_4bit=True,
         bnb_4bit_quant_type="nf4",
-        bnb_4bit_compute_dtype=torch.float16,
+        bnb_4bit_compute_dtype=torch.float32,
         bnb_4bit_use_double_quant=True
     )
 
@@ -114,14 +114,14 @@ def main():
     training_args = SFTConfig(
         output_dir=OUTPUT_DIR,
         dataset_text_field="text",
-        max_seq_length=512,
+        max_length=512,
         per_device_train_batch_size=4,
         gradient_accumulation_steps=4,
         learning_rate=2e-4,
         num_train_epochs=1,
         logging_steps=25,
         save_strategy="epoch",
-        fp16=True,
+        fp16=False,
         optim="paged_adamw_8bit",
         report_to="none"
     )
