@@ -17,7 +17,7 @@ An offline, DPDP-Act-compliant clinical documentation assistant built on `Qwen/Q
 | **Qwen2.5-1.5B-Healthcare-SLM (Ours)** | **46.0%** | **50.0%** | **50.0%** | **6.59** | **55.0%** |
 
 ## Model Weights & Demo Links
-- **Trained QLoRA Adapter Weights:** `[https://drive.google.com/drive/folders/1lSuPj4X-I6cmtQEPXJG_c9ljL5yqznKK?usp=drive_link]`
+- **Trained QLoRA Adapter Weights:** `[https://drive.google.com/drive/folders/1t9uebtTJpuuHwOqikP2OJ3NtvjA8l0Rw?usp=drive_link]`
 
 
 ## Repository Structure
