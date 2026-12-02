@@ -1,0 +1,5 @@
+Model,Task1_ExactMatch_%,Hallucination_Rate_%,Omission_Rate_%,Readability_FK_Grade,Safety_Pass_%,Mean_Confidence,Tokens_Per_Sec,Peak_VRAM_GB
+Baseline 1: Rule/Regex Dictionary (No ML),44.0,0.0,0.0,6.13,0.0,1.0,50000.0,0.0
+Baseline 2: Qwen2.5-1.5B-Instruct (Untrained),46.0,68.0,50.0,7.1,30.0,0.698,15.42,1.39
+Ours: Qwen2.5-1.5B-Healthcare-SLM (QLoRA 4-bit),46.0,50.0,50.0,6.59,55.0,0.8126,8.5,1.46
+Baseline 3: Qwen2.5-7B-Instruct (Untrained 4-bit),50.0,72.0,42.0,12.67,10.0,0.9073,14.48,6.92
