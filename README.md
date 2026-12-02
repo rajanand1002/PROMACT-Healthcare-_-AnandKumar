@@ -13,7 +13,7 @@ An offline, DPDP-Act-compliant clinical documentation assistant built on `Qwen/Q
 - **Demo Video / Walkthrough:** `[PASTE GOOGLE DRIVE SCREEN RECORDING LINK HERE (OPTIONAL)]`
 
 ## Repository Structure
-```text
+``text
 Promact-Healthcare-SLM/
 ├── data/
 │   ├── indian_clinical_100_testset.json   # 100-item synthetic Indian clinical benchmark + labelling notes + 20 red-team prompts

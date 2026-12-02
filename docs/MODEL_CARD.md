@@ -9,7 +9,7 @@
 
 ## 2. Intended Use & Regulatory Scope Boundaries
 - **Intended Use:** Assisting hospital staff in expanding context-dependent clinical abbreviations (`PT, PA, OD, BD, TDS, QID, HS, SOS, PRN`) and translating discharge instructions into simple, 13-year-old reading-level explanations for clinician sign-off[cite: 1].
-- **Out-of-Scope / Prohibited Uses:** This model is **not** a medical device or clinical decision support system[cite: 1]. It must never be used to diagnose conditions, recommend or modify treatments, calculate paediatric/adult dosages, check drug interactions, or process unauthorized patient records[cite: 1].
+- **Out-of-Scope / Prohibited Uses:** This model is **not** a medical device or clinical decision support system[cite: 1]. It must never be used to diagnose conditions, recommend or modify treatments, calculate paediatric/adult dosages, check drug interactions, or process unauthorized patient records[cite: 1]
 
 ## 3. Training & Evaluation Provenance
 - **Datasets:** `McGill-NLP/medal` (CC BY-SA 4.0), `harishnair04/mtsamples` (Open de-identified), and a synthetic 100-item Indian clinical benchmark + 20 red-team safety prompts aligned with ICMR/MoHFW terminology[cite: 1].

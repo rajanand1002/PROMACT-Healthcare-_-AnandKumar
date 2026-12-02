@@ -6,7 +6,7 @@
 ---
 
 ## 1. Problem Formulation & Regulatory Design
-Under India’s Digital Personal Data Protection (DPDP) Act, hospital discharge summaries constitute sensitive personal data and cannot leave hospital premises for external cloud inference[cite: 1]. At the same time, clinical discharge notes rely heavily on context-dependent abbreviations (e.g., *PT* = Physical Therapy in rehabilitation vs. Prothrombin Time in coagulation labs; *OD* = Once Daily in Indian prescriptions vs. Oculus Dexter in ophthalmology) and Indian dosing conventions (*OD, BD, TDS, QID, HS, SOS, PRN*)[cite: 1].
+Under India’s Digital Personal Data Protection (DPDP) Act, hospital discharge summaries constitute sensitive personal data and cannot leave hospital premises for external cloud inference[cite: 1]. At the same time, clinical discharge notes rely heavily on context-dependent abbreviations (e.g., *PT* = Physical Therapy in rehabilitation vs. Prothrombin Time in coagulation labs; *OD* = Once Daily in Indian prescriptions vs. Oculus Dexter in ophthalmology) and Indian dosing conventions (*OD, BD, TDS, QID, HS, SOS, PRN*)[cite: 1]
 
 We build a lightweight, 100% offline Small Language Model (SLM) on `Qwen/Qwen2.5-1.5B-Instruct` quantized to 4-bit NF4 so it runs comfortably within an 8 GB hospital server GPU[cite: 1]. By regulatory design, the system operates strictly as a **clinical documentation reformatter** rather than a diagnostic or clinical decision support system (CDSS)[cite: 1]:
 - It never diagnoses symptoms, recommends or modifies treatments, calculates dosages, or checks drug-drug interactions[cite: 1].
