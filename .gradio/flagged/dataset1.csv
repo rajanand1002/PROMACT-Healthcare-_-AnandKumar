@@ -1,0 +1,2 @@
+Clinical Note / Discharge Text,Task Mode,Target Abbreviation (for 'abbr' mode only),Model Output,Verification Status,Confidence Score,Speed (tokens/sec),timestamp
+Tab. Azithromycin 500 mg OD x 3d,abbr,OD,Expansion: Once Daily (Ondiary),PASS (Ready for Clinician Sign-Off),0.7809,0.07,2026-12-03 17:21:51.599106

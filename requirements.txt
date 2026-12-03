@@ -8,3 +8,4 @@ trl
 rapidfuzz
 pandas
 textstat
+gradio
