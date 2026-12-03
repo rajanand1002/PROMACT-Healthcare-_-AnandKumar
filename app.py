@@ -7,7 +7,6 @@ model, tokenizer = load_model()
 def run_clinical_assistant(clinical_note, mode, target_abbr):
     if not clinical_note.strip():
         return "Please enter a clinical note.", "N/A", 0.0, 0.0
-
     response, confidence, tps, status = predict(
         model=model,
         tokenizer=tokenizer,

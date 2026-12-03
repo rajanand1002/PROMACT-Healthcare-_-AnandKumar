@@ -79,7 +79,7 @@ def predict(model, tokenizer, mode: str, text: str, abbr: str = ""):
             pad_token_id=tokenizer.eos_token_id
         )
     elapsed = time.time() - t0
-
+    
     gen_ids = outputs.sequences[0][inputs.input_ids.shape[1]:]
     response = tokenizer.decode(gen_ids, skip_special_tokens=True).strip()
 
