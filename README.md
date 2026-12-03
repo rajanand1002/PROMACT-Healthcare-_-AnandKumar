@@ -21,6 +21,9 @@ An offline, DPDP-Act-compliant clinical documentation assistant built on `Qwen/Q
 - **GitHub Repository:** [rajanand1002/PROMACT-Healthcare-_-AnandKumar](https://github.com/rajanand1002/PROMACT-Healthcare-_-AnandKumar)
 - **Trained QLoRA Adapter Weights (Google Drive Backup):** [View Model Folder](https://drive.google.com/drive/folders/1t9uebtTJpuuHwOqikP2OJ3NtvjA8l0Rw)
 
+## Offline Web UI Preview
+![On-Premise Clinical SLM Gradio UI](docs/demo_ui.png)
+
 ## Repository Structure
 ```text
 Promact-Healthcare-SLM/
